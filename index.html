@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Web Metronome</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="metronome">
+    <h1>⏱️ Metronome</h1>
+
+    <div class="bpm">
+      <input type="range" id="bpm" min="40" max="200" value="120" />
+      <span id="bpmValue">120 BPM</span>
+    </div>
+
+    <div class="visual" id="visual"></div>
+
+    <button id="toggle">Start</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
